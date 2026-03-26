@@ -1,0 +1,29 @@
+{
+  "skill_name": "industry-research",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我做一个AI法律赛道的行业研究，L1速览就行，我在考虑要不要做这个方向的创业",
+      "expected_output": "A 2-3 page Quick Memo .docx in Chinese covering AI legal tech: definition, market size estimate, lifecycle stage, core drivers & constraints, top 3-5 players, and a verdict on whether this is a viable entrepreneurship direction with next steps",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我想了解一下中国宠物医疗这个赛道，做一个L2赛道扫描，目的是看看有没有投资机会",
+      "expected_output": "A 15-40 page Sector Scan .docx in Chinese with 5 chapters: industry overview (5W1H + PEST + value chain), market analysis (Top-Down + Bottom-Up dual sizing, sub-market segmentation, lifecycle positioning, business model evolution), competitive landscape (Lanchester classification, Porter's Five Forces, moat analysis, 3-7 company deep dives, comparison table), technology trends, and investment conclusions (SWOT, market verdict, opportunities/risks with probability, target screening matrix, growth flywheel, Red Team self-challenge). Plus appendices with data sources, methodology, confidence ratings, glossary, and disclaimer. Minimum 10 data tables.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Research the cross-border e-commerce SaaS industry, produce an L2 report. Our firm is considering strategic investment.",
+      "expected_output": "A 15-40 page Sector Scan .docx in English (following input language) with the same 5-chapter structure as Chinese L2 reports. Key terms should include Chinese translations in parentheses for China-specific concepts. Dual market sizing, competitive landscape with moat assessment, and strategic investment recommendations with Red Team challenge.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "帮我深入研究一下国内具身智能赛道，L2级别，我这里有几份参考资料你先看看",
+      "expected_output": "Agent should first absorb all user-provided reference files (reading in chunks if needed), cross-validate data points across sources, then produce a 25-40 page L2 .docx in Chinese. Report should demonstrate clear evidence of reference material integration: specific data points, company financials, and technical details drawn from the provided files, supplemented by web research to fill gaps. Quality should be noticeably higher than a web-research-only report.",
+      "files": ["reference-materials-placeholder.md"]
+    }
+  ]
+}
